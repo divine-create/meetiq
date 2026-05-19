@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "app/api/analyze/route.ts": {
+      "maxDuration": 120
+    },
+    "app/api/memory/analyze/route.ts": {
+      "maxDuration": 120
+    },
+    "app/api/chat/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/memory/query/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
